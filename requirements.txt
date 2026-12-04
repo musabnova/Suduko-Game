@@ -1,0 +1,2 @@
+# This project uses only the Python standard library (tkinter, random, copy, time).
+# No external packages need to be installed.
